@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificates — IbraTech | Ibrahim Mohammed Lotsu</title>
+  <meta name="description" content="Certifications and qualifications of Ibrahim Mohammed Lotsu — web development, digital skills, and academic achievements.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Ibra<span>Tech</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="certificates.html">Certificates</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="services.html">Services</a>
+  <a href="certificates.html">Certificates</a>
+  <a href="contact.html">Contact</a>
+  <button class="theme-toggle" onclick="toggleTheme()" style="margin-top:0.5rem"></button>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <span class="section-tag">Proof of Work</span>
+  <h1 class="section-title" style="color:var(--white)">My <span>Certificates</span></h1>
+  <p>Click any certificate to view it full-size. Skills backed by credentials.</p>
+</div>
+
+<!-- CERTIFICATES GRID -->
+<section class="section">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem">
+      <span class="section-tag reveal">Qualifications</span>
+      <h2 class="section-title reveal">Earned & <span>Certified</span></h2>
+      <p class="section-sub reveal" style="margin:0 auto">
+        Each certificate represents hours of study, practice, and commitment to excellence.
+        Click to enlarge.
+      </p>
+    </div>
+
+    <div class="certs-grid">
+
+      <!-- HOW TO ADD A CERTIFICATE:
+           1. Copy one <div class="cert-card"> block below
+           2. Change the emoji, cert-name, cert-issuer, cert-date
+           3. Optionally add:  <img src="images/cert-name.jpg" alt="..."> inside .cert-img
+           4. Save — it appears automatically -->
+
+      <div class="cert-card reveal">
+        <div class="cert-img">
+          <!-- Replace with: <img src="images/cert-html-css.jpg" alt="HTML & CSS Certificate"> -->
+          🎖️
+        </div>
+        <div class="cert-body">
+          <div class="cert-name">HTML & CSS Fundamentals</div>
+          <div class="cert-issuer">freeCodeCamp</div>
+          <div class="cert-date">2022</div>
+          <div class="cert-zoom">🔍 Click to enlarge</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-img">🏆</div>
+        <div class="cert-body">
+          <div class="cert-name">JavaScript Algorithms & Data Structures</div>
+          <div class="cert-issuer">freeCodeCamp</div>
+          <div class="cert-date">2023</div>
+          <div class="cert-zoom">🔍 Click to enlarge</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-img">📜</div>
+        <div class="cert-body">
+          <div class="cert-name">Responsive Web Design</div>
+          <div class="cert-issuer">freeCodeCamp</div>
+          <div class="cert-date">2022</div>
+          <div class="cert-zoom">🔍 Click to enlarge</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-img">🌐</div>
+        <div class="cert-body">
+          <div class="cert-name">Digital Skills: Web</div>
+          <div class="cert-issuer">Accenture / FutureLearn</div>
+          <div class="cert-date">2023</div>
+          <div class="cert-zoom">🔍 Click to enlarge</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-img">🎓</div>
+        <div class="cert-body">
+          <div class="cert-name">Introduction to Accounting</div>
+          <div class="cert-issuer">University of Ghana</div>
+          <div class="cert-date">2022</div>
+          <div class="cert-zoom">🔍 Click to enlarge</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-img">📊</div>
+        <div class="cert-body">
+          <div class="cert-name">Google Digital Marketing</div>
+          <div class="cert-issuer">Google / Coursera</div>
+          <div class="cert-date">2024</div>
+          <div class="cert-zoom">🔍 Click to enlarge</div>
+        </div>
+      </div>
+
+      <!-- ADD MORE CERTIFICATES HERE using the same pattern above -->
+
+    </div>
+  </div>
+</section>
+
+<!-- Certificate Modal (zoom view) -->
+<div class="modal-overlay" id="cert-modal" role="dialog" aria-modal="true" aria-label="Certificate view">
+  <div class="modal-box" style="max-width:640px;text-align:center">
+    <button class="modal-close" id="close-cert-modal" aria-label="Close">✕</button>
+    <div style="padding:2.5rem">
+      <div id="cert-modal-img" style="margin-bottom:1.5rem;min-height:200px;display:flex;align-items:center;justify-content:center"></div>
+      <h3 id="cert-modal-name" style="font-family:var(--font-display);font-size:1.5rem;color:var(--text)"></h3>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="color:var(--white)">Ibra<span>Tech</span></div>
+      <p class="footer-desc">Bridging Business, Accounting, and Technology. Premium digital solutions from Ghana.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="services.html">Services</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html#cv">Download CV</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:lotsuibrahim2@gmail.com">lotsuibrahim2@gmail.com</a></li>
+        <li><a href="tel:0544824384">0544824384</a></li>
+        <li><a href="https://wa.me/233544823484" target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 IbraTech — Ibrahim Mohammed Lotsu. All rights reserved.</span>
+    <div class="footer-socials">
+      <a href="https://wa.me/233544823484" target="_blank" class="social-link">💬</a>
+      <a href="mailto:lotsuibrahim2@gmail.com" class="social-link">✉️</a>
+      <a href="#" class="social-link">🔗</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

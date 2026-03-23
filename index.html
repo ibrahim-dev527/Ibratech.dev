@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IbraTech — Ibrahim Mohammed Lotsu | Web Developer & Accounting Student</title>
+  <meta name="description" content="IbraTech — Premium web development by Ibrahim Mohammed Lotsu. Bridging Business, Accounting, and Technology.">
+  <meta name="keywords" content="web developer Ghana, portfolio, IbraTech, Ibrahim Lotsu, accounting, websites">
+  <meta property="og:title" content="IbraTech — Ibrahim Mohammed Lotsu">
+  <meta property="og:description" content="Bridging Business, Accounting, and Technology">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ── LOADING SCREEN ── -->
+<div id="loader">
+  <div class="loader-logo">Ibra<span>Tech</span></div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- ── NAVBAR ── -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Ibra<span>Tech</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="certificates.html">Certificates</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+    <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="services.html">Services</a>
+  <a href="certificates.html">Certificates</a>
+  <a href="contact.html">Contact</a>
+  <button class="theme-toggle" onclick="toggleTheme()" style="margin-top:0.5rem" aria-label="Toggle theme"></button>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <!-- Background Slideshow -->
+  <div class="hero-slides">
+    <div class="hero-slide active">
+         <img class="hero-img" src="images/ibratech.jpeg" alt="Ibrahim Mohammed Lotsu"> 
+    </div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <!-- Text -->
+    <div class="hero-text-block">
+      <div class="hero-eyebrow">Web Developer & Accounting Student</div>
+      <h1 class="hero-title">
+        Bridging Business,<br>
+        <span>Accounting,</span><br>
+        and Technology
+      </h1>
+      <p class="hero-subtitle">
+        I'm Ibrahim Mohammed Lotsu — I build premium websites that don't just look good,
+        they think like a business. From portfolios to full platforms, let's build something that works.
+      </p>
+      <div class="hero-btns">
+        <a href="contact.html" class="btn btn-gold">🚀 Get Your Website</a>
+        <a href="projects.html" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.3)">📂 View Projects</a>
+      </div>
+      <div class="hero-badges">
+        <span class="hero-badge">🇬🇭 Ghana</span>
+        <span class="hero-badge">💼 Accounting</span>
+        <span class="hero-badge">🌐 Web Dev</span>
+        <span class="hero-badge">⚡ Problem Solver</span>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="hero-image-wrap">
+      <div class="hero-img-ring">
+        <div class="hero-img-placeholder">
+          <img class="hero-img" src="images/ibratech.jpeg" alt="Ibrahim Mohammed Lotsu"> 
+          👨‍💻
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<!-- ── STATS BAR ── -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="5" data-suffix="+">0+</div>
+      <div class="stat-label">Projects Completed</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="100" data-suffix="%">0%</div>
+      <div class="stat-label">Client Satisfaction</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="2" data-suffix="+">0+</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="3" data-suffix="">0</div>
+      <div class="stat-label">Service Areas</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── WHY I'M DIFFERENT ── -->
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:3rem;">
+      <span class="section-tag reveal">The IbraTech Edge</span>
+      <h2 class="section-title reveal">Why I'm <span>Different</span></h2>
+      <p class="section-sub reveal" style="margin:0 auto">
+        Most developers just write code. I write code that serves your business goals.
+      </p>
+    </div>
+
+    <div class="diff-grid">
+      <div class="diff-item reveal">
+        <div class="diff-icon">🧮</div>
+        <div class="diff-title">Accounting Mindset</div>
+        <div class="diff-desc">I understand ROI, costs, and business performance — so every decision I make on your site is informed by real business thinking.</div>
+      </div>
+      <div class="diff-item reveal">
+        <div class="diff-icon">💡</div>
+        <div class="diff-title">Problem-First Approach</div>
+        <div class="diff-desc">Before I write a single line of code, I understand your problem. The best solution is always about solving the right thing.</div>
+      </div>
+      <div class="diff-item reveal">
+        <div class="diff-icon">📱</div>
+        <div class="diff-title">Mobile-First Design</div>
+        <div class="diff-desc">In Ghana and across Africa, most users are on mobile. Every site I build is designed for mobile first, then scaled up beautifully.</div>
+      </div>
+      <div class="diff-item reveal">
+        <div class="diff-icon">⚡</div>
+        <div class="diff-title">Speed & Performance</div>
+        <div class="diff-desc">Slow websites lose customers. I optimise every project for speed, low data usage, and fast loading — even on Ghana's network conditions.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURED PROJECTS ── -->
+<section class="section" style="background:var(--bg-surface);">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:3rem;">
+      <div>
+        <span class="section-tag reveal">Portfolio Highlights</span>
+        <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+      </div>
+      <a href="projects.html" class="btn btn-outline reveal">View All Projects →</a>
+    </div>
+
+    <!-- Featured 3 projects previewed (links to full projects page) -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.8rem">
+
+      <div class="glass-card reveal" style="padding:2rem;cursor:pointer" onclick="location.href='projects.html'">
+        <div style="font-size:2.5rem;margin-bottom:1rem">✅</div>
+        <span class="section-tag" style="font-size:0.68rem">FinTech Tool</span>
+        <h3 style="font-family:var(--font-display);font-size:1.3rem;margin:0.5rem 0;color:var(--text)">IbraCheck</h3>
+        <p style="font-size:0.85rem;color:var(--text-sub);line-height:1.7">A smart verification and checklist tool that streamlines financial auditing for small businesses.</p>
+      </div>
+
+      <div class="glass-card reveal" style="padding:2rem;cursor:pointer" onclick="location.href='projects.html'">
+        <div style="font-size:2.5rem;margin-bottom:1rem">🌾</div>
+        <span class="section-tag" style="font-size:0.68rem">AgriTech</span>
+        <h3 style="font-family:var(--font-display);font-size:1.3rem;margin:0.5rem 0;color:var(--text)">FarmLink</h3>
+        <p style="font-size:0.85rem;color:var(--text-sub);line-height:1.7">Connecting Ghanaian farmers directly to buyers — cutting middlemen and ensuring fair market prices.</p>
+      </div>
+
+      <div class="glass-card reveal" style="padding:2rem;cursor:pointer" onclick="location.href='projects.html'">
+        <div style="font-size:2.5rem;margin-bottom:1rem">💇</div>
+        <span class="section-tag" style="font-size:0.68rem">E-Commerce</span>
+        <h3 style="font-family:var(--font-display);font-size:1.3rem;margin:0.5rem 0;color:var(--text)">B_lit Hairs</h3>
+        <p style="font-size:0.85rem;color:var(--text-sub);line-height:1.7">A premium e-commerce website for a Ghanaian beauty brand with WhatsApp ordering integration.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem;">
+      <span class="section-tag reveal">Client Voices</span>
+      <h2 class="section-title reveal">What Clients <span>Say</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Ibrahim built our organisation website from scratch. He understood exactly what we needed — clean, professional, and easy to update. Highly recommend!</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">🎓</div>
+          <div>
+            <div class="testimonial-name">COMSA Executive</div>
+            <div class="testimonial-role">Commerce Students Association</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">The campaign website he built for us was incredible. We got so many compliments from voters, and it really helped elevate our campaign image.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">🗳️</div>
+          <div>
+            <div class="testimonial-name">SRC Presidential Candidate</div>
+            <div class="testimonial-role">Student Elections Campaign</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Our hair business has gotten so much more visibility online since Ibrahim built our site. Customers now order directly through WhatsApp from the site!</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">💇</div>
+          <div>
+            <div class="testimonial-name">B_lit Hairs Owner</div>
+            <div class="testimonial-role">Beauty & Hair Products</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BAND ── -->
+<section style="background:linear-gradient(135deg,var(--navy),var(--navy-mid));padding:5rem 5%;text-align:center;">
+  <div class="container">
+    <span class="section-tag reveal" style="border-color:rgba(201,168,76,0.5)">Ready to Start?</span>
+    <h2 class="section-title reveal" style="color:var(--white)">Let's Build Something <span>Amazing</span></h2>
+    <p class="section-sub reveal" style="color:rgba(255,255,255,0.6);margin:0 auto 2.5rem">
+      Whether you need a portfolio, business website, or a full web platform — I've got you covered.
+      Let's talk about your project.
+    </p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+      <a href="contact.html" class="btn btn-gold reveal">📩 Get In Touch</a>
+      <a href="services.html" class="btn btn-outline reveal" style="color:#fff;border-color:rgba(255,255,255,0.3)">🛠 View Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="color:var(--white)">Ibra<span>Tech</span></div>
+      <p class="footer-desc">Bridging Business, Accounting, and Technology. Building premium digital experiences for Ghanaian businesses and beyond.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="services.html">Services</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html#cv">Download CV</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:lotsuibrahim2@gmail.com">lotsuibrahim2@gmail.com</a></li>
+        <li><a href="tel:0544824384">0544824384</a></li>
+        <li><a href="https://wa.me/233544823484" target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 IbraTech — Ibrahim Mohammed Lotsu. All rights reserved.</span>
+    <div class="footer-socials">
+      <a href="https://wa.me/233544823484" target="_blank" class="social-link" aria-label="WhatsApp">💬</a>
+      <a href="mailto:lotsuibrahim2@gmail.com" class="social-link" aria-label="Email">✉️</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">🔗</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="js/script.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

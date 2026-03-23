@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — IbraTech | Ibrahim Mohammed Lotsu</title>
+  <meta name="description" content="Get in touch with Ibrahim Mohammed Lotsu for web development projects. Email, phone, and WhatsApp contact options.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Ibra<span>Tech</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="certificates.html">Certificates</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="services.html">Services</a>
+  <a href="certificates.html">Certificates</a>
+  <a href="contact.html">Contact</a>
+  <button class="theme-toggle" onclick="toggleTheme()" style="margin-top:0.5rem"></button>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <span class="section-tag">Let's Talk</span>
+  <h1 class="section-title" style="color:var(--white)">Get In <span>Touch</span></h1>
+  <p>Have a project in mind? Let's discuss it. I respond fast — usually within a few hours.</p>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="section">
+  <div class="contact-grid container">
+
+    <!-- Left: Contact Info -->
+    <div>
+      <span class="section-tag reveal">Direct Channels</span>
+      <h2 class="section-title reveal">Reach Me <span>Directly</span></h2>
+      <p class="section-sub reveal" style="margin-bottom:2rem">
+        All contact options below are live and active. Pick whichever is easiest for you.
+      </p>
+
+      <!-- Email -->
+      <div class="contact-info-item reveal">
+        <div class="contact-icon">📧</div>
+        <div class="contact-info-text">
+          <strong>Email</strong>
+          <a href="mailto:lotsuibrahim2@gmail.com">lotsuibrahim2@gmail.com</a>
+          <div class="contact-btn-row" style="margin-top:0.7rem">
+            <a href="mailto:lotsuibrahim2@gmail.com" class="contact-btn contact-btn-email">📧 Send Email</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phone -->
+      <div class="contact-info-item reveal">
+        <div class="contact-icon">📞</div>
+        <div class="contact-info-text">
+          <strong>Phone</strong>
+          <a href="tel:0544824384">0544824384</a>
+          <a href="tel:0554196068">0554196068</a>
+          <div class="contact-btn-row" style="margin-top:0.7rem">
+            <a href="tel:0544824384" class="contact-btn contact-btn-phone">📞 Call Now</a>
+            <a href="tel:0554196068" class="contact-btn contact-btn-phone">📞 Alt Number</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- WhatsApp -->
+      <div class="contact-info-item reveal">
+        <div class="contact-icon">💬</div>
+        <div class="contact-info-text">
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/233544823484" target="_blank" rel="noopener">+233 544 823 484</a>
+          <div class="contact-btn-row" style="margin-top:0.7rem">
+            <a href="https://wa.me/233544823484?text=Hello%20Ibrahim%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20project."
+               target="_blank" rel="noopener" class="contact-btn contact-btn-whatsapp">
+              💬 Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location -->
+      <div class="contact-info-item reveal">
+        <div class="contact-icon">📍</div>
+        <div class="contact-info-text">
+          <strong>Location</strong>
+          <span style="font-size:0.95rem;color:var(--text)">Ghana 🇬🇭 — Available Remotely Worldwide</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right: Contact Form -->
+    <div class="reveal-right">
+      <span class="section-tag">Send a Message</span>
+      <h2 class="section-title">Start a <span>Conversation</span></h2>
+      <p style="color:var(--text-sub);font-size:0.9rem;margin-bottom:2rem">
+        Fill in the form below and I'll get back to you as soon as possible.
+      </p>
+
+      <form class="contact-form" id="contact-form" novalidate>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem">
+          <div class="form-group">
+            <label class="form-label" for="fname">First Name</label>
+            <input class="form-input" type="text" id="fname" name="fname"
+                   placeholder="Your first name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="lname">Last Name</label>
+            <input class="form-input" type="text" id="lname" name="lname"
+                   placeholder="Your last name">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input class="form-input" type="email" id="email" name="email"
+                 placeholder="yourname@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="service">What Do You Need?</label>
+          <select class="form-input" id="service" name="service">
+            <option value="">— Select a service —</option>
+            <option>Business Website</option>
+            <option>Portfolio Website</option>
+            <option>Campaign Website</option>
+            <option>Landing Page</option>
+            <option>Other / Not Sure Yet</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="budget">Approximate Budget</label>
+          <select class="form-input" id="budget" name="budget">
+            <option value="">— Select a range —</option>
+            <option>Under GHS 500</option>
+            <option>GHS 500 – 1,000</option>
+            <option>GHS 1,000 – 2,500</option>
+            <option>GHS 2,500+</option>
+            <option>Let's discuss</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="message">Tell Me About Your Project</label>
+          <textarea class="form-textarea" id="message" name="message"
+                    placeholder="Describe what you need, your timeline, and any important details…"
+                    required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;font-size:1rem;padding:15px">
+          🚀 Send Message
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--bg-surface)">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem">
+      <span class="section-tag reveal">Common Questions</span>
+      <h2 class="section-title reveal">Quick <span>FAQ</span></h2>
+    </div>
+    <div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:1rem">
+
+      <details class="glass-card reveal" style="padding:1.4rem;cursor:pointer">
+        <summary style="font-weight:600;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center">
+          How long does a website take? <span style="color:var(--gold)">+</span>
+        </summary>
+        <p style="font-size:0.88rem;color:var(--text-sub);margin-top:0.8rem;line-height:1.75">
+          It depends on the complexity. A simple landing page can be done in 24–48 hours.
+          A full business website typically takes 3–7 days. I always confirm timelines before starting.
+        </p>
+      </details>
+
+      <details class="glass-card reveal" style="padding:1.4rem;cursor:pointer">
+        <summary style="font-weight:600;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center">
+          What do I need to provide? <span style="color:var(--gold)">+</span>
+        </summary>
+        <p style="font-size:0.88rem;color:var(--text-sub);margin-top:0.8rem;line-height:1.75">
+          Just your business information, any existing logos or images, and a clear idea of what you want.
+          I'll guide you through everything else — no technical knowledge needed on your part.
+        </p>
+      </details>
+
+      <details class="glass-card reveal" style="padding:1.4rem;cursor:pointer">
+        <summary style="font-weight:600;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Do you offer hosting? <span style="color:var(--gold)">+</span>
+        </summary>
+        <p style="font-size:0.88rem;color:var(--text-sub);margin-top:0.8rem;line-height:1.75">
+          I can help you set up hosting on platforms like Netlify, Vercel, or a custom domain.
+          I'll walk you through the process so you own and control your website fully.
+        </p>
+      </details>
+
+      <details class="glass-card reveal" style="padding:1.4rem;cursor:pointer">
+        <summary style="font-weight:600;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Can I update the website myself? <span style="color:var(--gold)">+</span>
+        </summary>
+        <p style="font-size:0.88rem;color:var(--text-sub);margin-top:0.8rem;line-height:1.75">
+          Yes! I build sites with clean, well-commented code. For project-based sites, adding new content
+          is as simple as editing a data file. I also offer training after delivery.
+        </p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="color:var(--white)">Ibra<span>Tech</span></div>
+      <p class="footer-desc">Bridging Business, Accounting, and Technology. Premium digital solutions from Ghana.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="services.html">Services</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html#cv">Download CV</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:lotsuibrahim2@gmail.com">lotsuibrahim2@gmail.com</a></li>
+        <li><a href="tel:0544824384">0544824384</a></li>
+        <li><a href="https://wa.me/233544823484" target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 IbraTech — Ibrahim Mohammed Lotsu. All rights reserved.</span>
+    <div class="footer-socials">
+      <a href="https://wa.me/233544823484" target="_blank" class="social-link">💬</a>
+      <a href="mailto:lotsuibrahim2@gmail.com" class="social-link">✉️</a>
+      <a href="#" class="social-link">🔗</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>
